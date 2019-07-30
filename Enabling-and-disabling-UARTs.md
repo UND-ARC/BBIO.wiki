@@ -23,3 +23,7 @@ This information was stolen from [this StackOverflow answer](https://stackoverfl
 It should be noted that I was able to enable and use as a test the UART4 port with a GPS chip by only adding the DTBO file without enabling the `capemgr` setting.
 
 Remember that you cannot simply **add** these lines if they are already present -- having multiple overlays at the same addresses will cause conflict and possibly undefined (bad) behavior.
+
+# Disabling UART ports
+
+To disable a UART port, simply remove all applicable settings from the `/boot/uEnv.txt` file, effectively reversing the steps to enable it.
